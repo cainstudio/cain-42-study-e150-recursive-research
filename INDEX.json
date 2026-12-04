@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e150-recursive-research-2026-11-22",
+  "seal": "OMEGA-000000082",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-23T21:12:57Z",
+  "sealed_merkle_root": "f990aef92e47c18589607bf245b075c3e107ac2c42eda51de947d86268a65848",
+  "root_matches": true,
+  "study_verdict": "see the bundle report"
+ }
+]

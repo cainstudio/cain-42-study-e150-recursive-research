@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e150-recursive-research-2026-11-22": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e150-recursive-research-2026-11-22/",
+   "decision_id": "fd_ea1f4fe7ce714b0ea4a58110",
+   "ip_flagged": 0,
+   "merkle_root": "f990aef92e47c18589607bf245b075c3e107ac2c42eda51de947d86268a65848",
+   "seal_label": "OMEGA-000000082",
+   "seal_number": 82,
+   "sealed_at": "2026-11-23T21:12:57Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e150_offline.py: exit 0 \u00b7 24/24 checks passed"
+  }
+ }
+}
